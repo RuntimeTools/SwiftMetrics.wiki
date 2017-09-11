@@ -1,3 +1,5 @@
+Do this on all supported Swift levels:
+
 1. Make sure you are actually running the **exact** code that is about to be released
 2. Check all the graphs load and start plotting data. You may need to trigger some http events
 3. Check the web console for errors and erroneous logging (A warning saying "Synchronous XMLHttpRequest on the main thread is deprecated.." is expected (related to loading translation files)
