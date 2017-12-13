@@ -10,5 +10,6 @@ SwiftMetricsBluemix sends data to the auto-scaling agent in Bluemix, so testing 
 
 5. Open the page for the Auto-scaling service from your Bluemix home screen. Select 'Manage' to create a policy.
 
-6. After your application has been running for a while use the Metric Statistics tab to look at data that the Auto-scaling service has received. Swiftmetrics provides the Response Times so we need to see some data there.
+6. After your application has been running for a while use the Metric Statistics tab to look at data that the Auto-scaling service has received. Swiftmetrics provides the Response Times so we need to see some data there, e.g:
 
+[[images/autoscalingResponseTimes.PNG]]
