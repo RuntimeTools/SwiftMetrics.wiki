@@ -4,7 +4,7 @@ SwiftMetricsBluemix sends data to the auto-scaling agent in Bluemix, so testing 
 
 2. Deploy the application using `bx app push`
 
-3. Create the auto-scaling service: For stage1 server use https://console.stage1.bluemix.net/catalog/services/auto-scaling
+3. Create the auto-scaling service. Use https://console.bluemix.net/catalog/services/auto-scaling or for stage1 server use https://console.stage1.bluemix.net/catalog/services/auto-scaling (or search the catalog for "Auto-scaling")
 
 4. Attach the auto-scaling service to your app. It will need to be redeployed.
 
